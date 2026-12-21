@@ -6,3 +6,10 @@ __pycache__/
 *.pyc
 data/aws_real_cost_daily.csv
 *.db
+
+.env
+.env.*
+node_modules/
+venv/
+.venv/
+__pycache__/
