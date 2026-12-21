@@ -1,0 +1,8 @@
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+data/aws_real_cost_daily.csv
+*.db
